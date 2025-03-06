@@ -1,0 +1,20 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: content-service-scaler
+spec:
+  scaleTargetRef:
+    name: content-service
+  minReplicaCount: 2
+  maxReplicaCount: 10
+  triggers:
+  - type: azure-servicebus
+    metadata:
+      queueName: content-queue
+      namespace: content-service-bus
+      messageCount: "10"
+  - type: azure-cosmosdb
+    metadata:
+      databaseName: content-db
+      containerName: generated-content
+      messageCount: "10"

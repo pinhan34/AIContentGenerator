@@ -1,0 +1,80 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: content-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: content-service
+  template:
+    metadata:
+      labels:
+        app: content-service
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      containers:
+      - name: content-service
+        image: 250780/content-service:latest
+        resources:
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+          requests:
+            cpu: "250m"
+            memory: "256Mi"
+        volumeMounts:
+        - name: logs-volume
+          mountPath: /app/logs
+        ports:
+        - containerPort: 80
+        env:
+        - name: AzureServiceBus__ConnectionString
+          valueFrom:
+            secretKeyRef:
+              name: azure-secrets
+              key: service-bus-connection
+        - name: OpenAI__ApiKey
+          valueFrom:
+            secretKeyRef:
+              name: openai-secrets
+              key: api-key
+        - name: Redis__ConnectionString
+          valueFrom:
+            secretKeyRef:
+              name: azure-redis-secret
+              key: redis-connection-string
+        - name: Redis__CacheExpirationSeconds
+          value: "300"
+        - name: ApplicationInsights__InstrumentationKey
+          valueFrom:
+            secretKeyRef:
+              name: app-insights-secret
+              key: app-insights-key
+        - name: CosmosDB__ConnectionString
+          valueFrom:
+            secretKeyRef:
+              name: cosmosdb-secret
+              key: COSMOSDB_CONNECTION_STRING
+        - name: CosmosDB__DatabaseName
+          value: "content-db"
+        - name: CosmosDB__ContainerName
+          value: "blogposts"
+      volumes:
+      - name: logs-volume
+        emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: content-service
+spec:
+  selector:
+    app: content-service
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP

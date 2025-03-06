@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  content-service:
+    image: content-service   # The name of the image to run
+    build:
+      context: .             # The root directory of your project
+      dockerfile: ContentService/Dockerfile  # Path to your Dockerfile
+    container_name: content-service-container
+    ports:
+      - "8080:80"            # Map port 80 inside the container to port 8080 on your machine
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - CONNECTION_STRING=your_connection_string_here
+    depends_on:
+      - redis                # Ensures Redis starts before the service
+
+  redis:
+    image: redis:latest
+    container_name: redis-container
+    ports:
+      - "6379:6379"          # Expose Redis for caching
+    restart: always

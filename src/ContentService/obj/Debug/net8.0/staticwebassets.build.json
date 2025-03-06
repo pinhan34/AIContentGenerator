@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "jX8qQeZptoGJcLl205L0CSsHF7GxWpCLdsC4DoqcYbg=",
+  "Source": "ContentService",
+  "BasePath": "_content/ContentService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
