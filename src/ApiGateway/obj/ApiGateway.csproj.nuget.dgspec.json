@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\ApiGateway.csproj": {}
+    "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\ApiGateway.csproj": {}
   },
   "projects": {
-    "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\ApiGateway.csproj": {
+    "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\ApiGateway.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\ApiGateway.csproj",
+        "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\ApiGateway.csproj",
         "projectName": "ApiGateway",
-        "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\ApiGateway.csproj",
+        "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\ApiGateway.csproj",
         "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\obj\\",
+        "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -28,11 +28,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\ContentService.csproj": {
-                "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\ContentService.csproj"
+              "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj": {
+                "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj"
               },
-              "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj": {
-                "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj"
+              "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj": {
+                "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj"
               }
             }
           }
@@ -109,14 +109,14 @@
         }
       }
     },
-    "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\ContentService.csproj": {
+    "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\ContentService.csproj",
+        "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj",
         "projectName": "ContentService",
-        "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\ContentService.csproj",
+        "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj",
         "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ContentService\\obj\\",
+        "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -133,8 +133,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj": {
-                "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj"
+              "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj": {
+                "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj"
               }
             }
           }
@@ -227,14 +227,14 @@
         }
       }
     },
-    "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj": {
+    "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj",
+        "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
         "projectName": "Shared",
-        "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj",
+        "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
         "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\obj\\",
+        "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mxgtxN1JFvU=",
+  "dgSpecHash": "MayiSG7Chec=",
   "success": true,
-  "projectFilePath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\ApiGateway\\ApiGateway.csproj",
+  "projectFilePath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ApiGateway\\ApiGateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\binoc\\.nuget\\packages\\azure.core\\1.44.1\\azure.core.1.44.1.nupkg.sha512",
     "C:\\Users\\binoc\\.nuget\\packages\\azure.core.amqp\\1.3.0\\azure.core.amqp.1.3.0.nupkg.sha512",

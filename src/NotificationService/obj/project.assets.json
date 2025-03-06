@@ -6121,11 +6121,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\NotificationService\\NotificationService.csproj",
+      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\NotificationService\\NotificationService.csproj",
       "projectName": "NotificationService",
-      "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\NotificationService\\NotificationService.csproj",
+      "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\NotificationService\\NotificationService.csproj",
       "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-      "outputPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\NotificationService\\obj\\",
+      "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\NotificationService\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -6142,8 +6142,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj": {
-              "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj"
+            "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj": {
+              "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj"
             }
           }
         }

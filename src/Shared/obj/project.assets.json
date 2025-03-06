@@ -5726,11 +5726,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj",
+      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
       "projectName": "Shared",
-      "projectPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\Shared.csproj",
+      "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
       "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-      "outputPath": "D:\\ProjectsCursor\\NewProjectToTry\\AIContentGenerator\\src\\Shared\\obj\\",
+      "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
