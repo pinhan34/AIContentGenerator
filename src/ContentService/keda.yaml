@@ -3,10 +3,6 @@ kind: ScaledObject
 metadata:
   name: content-service-scaler
 spec:
-  scaleTargetRef:
-    name: content-service
-  minReplicaCount: 2
-  maxReplicaCount: 10
   triggers:
   - type: azure-servicebus
     metadata:

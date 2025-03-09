@@ -1,0 +1,147 @@
+trigger:
+- main  # Trigger the pipeline when changes are pushed to the main branch
+
+pool:
+  vmImage: 'windows-latest'  # Use a Windows agent (or 'ubuntu-latest' for Linux)
+
+variables:
+  buildConfiguration: 'Release'
+  azureSubscription: 'your-azure-subscription-name'  # Replace with your Azure subscription name
+  contentServiceAppName: 'content-service-app'       # Replace with your Content Service App Service name
+  notificationServiceAppName: 'notification-service-app' # Replace with your Notification Service App Service name
+  apiGatewayAppName: 'api-gateway-app'               # Replace with your API Gateway App Service name
+  resourceGroup: 'your-resource-group-name'          # Replace with your Azure resource group name
+
+stages:
+- stage: Build
+  displayName: 'Build Stage'
+  jobs:
+  - job: Build_Shared
+    displayName: 'Build Shared Library'
+    steps:
+    - task: UseDotNet@2
+      inputs:
+        packageType: 'sdk'
+        version: '6.x'  # Replace with the .NET version you're using
+        installationPath: $(Agent.ToolsDirectory)/dotnet
+
+    - task: NuGetCommand@2
+      inputs:
+        restoreSolution: '**/Shared/*.sln'  # Restore NuGet packages for the Shared library
+
+    - task: VSBuild@1
+      inputs:
+        solution: '**/Shared/*.sln'
+        configuration: '$(buildConfiguration)'
+
+  - job: Build_ContentService
+    displayName: 'Build Content Service'
+    dependsOn: Build_Shared
+    steps:
+    - task: UseDotNet@2
+      inputs:
+        packageType: 'sdk'
+        version: '6.x'
+        installationPath: $(Agent.ToolsDirectory)/dotnet
+
+    - task: NuGetCommand@2
+      inputs:
+        restoreSolution: '**/ContentService/*.sln'
+
+    - task: VSBuild@1
+      inputs:
+        solution: '**/ContentService/*.sln'
+        configuration: '$(buildConfiguration)'
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)/ContentService'
+        ArtifactName: 'ContentService'
+        publishLocation: 'Container'
+
+  - job: Build_NotificationService
+    displayName: 'Build Notification Service'
+    dependsOn: Build_Shared
+    steps:
+    - task: UseDotNet@2
+      inputs:
+        packageType: 'sdk'
+        version: '6.x'
+        installationPath: $(Agent.ToolsDirectory)/dotnet
+
+    - task: NuGetCommand@2
+      inputs:
+        restoreSolution: '**/NotificationService/*.sln'
+
+    - task: VSBuild@1
+      inputs:
+        solution: '**/NotificationService/*.sln'
+        configuration: '$(buildConfiguration)'
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)/NotificationService'
+        ArtifactName: 'NotificationService'
+        publishLocation: 'Container'
+
+  - job: Build_ApiGateway
+    displayName: 'Build API Gateway'
+    dependsOn: Build_Shared
+    steps:
+    - task: UseDotNet@2
+      inputs:
+        packageType: 'sdk'
+        version: '6.x'
+        installationPath: $(Agent.ToolsDirectory)/dotnet
+
+    - task: NuGetCommand@2
+      inputs:
+        restoreSolution: '**/ApiGateway/*.sln'
+
+    - task: VSBuild@1
+      inputs:
+        solution: '**/ApiGateway/*.sln'
+        configuration: '$(buildConfiguration)'
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)/ApiGateway'
+        ArtifactName: 'ApiGateway'
+        publishLocation: 'Container'
+
+- stage: Deploy
+  displayName: 'Deploy Stage'
+  dependsOn: Build
+  jobs:
+  - job: Deploy_ContentService
+    displayName: 'Deploy Content Service'
+    steps:
+    - task: AzureRmWebAppDeployment@4
+      inputs:
+        azureSubscription: '$(azureSubscription)'
+        appType: 'webApp'
+        WebAppName: '$(contentServiceAppName)'
+        ResourceGroupName: '$(resourceGroup)'
+        packageForLinux: '$(Pipeline.Workspace)/ContentService/**/*.zip'
+
+  - job: Deploy_NotificationService
+    displayName: 'Deploy Notification Service'
+    steps:
+    - task: AzureRmWebAppDeployment@4
+      inputs:
+        azureSubscription: '$(azureSubscription)'
+        appType: 'webApp'
+        WebAppName: '$(notificationServiceAppName)'
+        ResourceGroupName: '$(resourceGroup)'
+        packageForLinux: '$(Pipeline.Workspace)/NotificationService/**/*.zip'
+
+  - job: Deploy_ApiGateway
+    displayName: 'Deploy API Gateway'
+    steps:
+    - task: AzureRmWebAppDeployment@4
+      inputs:
+        azureSubscription: '$(azureSubscription)'
+        appType: 'webApp'
+        WebAppName: '$(apiGatewayAppName)'
+        ResourceGroupName: '$(resourceGroup)'
+        packageForLinux: '$(Pipeline.Workspace)/ApiGateway/**/*.zip'
