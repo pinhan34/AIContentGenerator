@@ -5726,11 +5726,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
+      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\Shared\\Shared.csproj",
       "projectName": "Shared",
-      "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj",
+      "projectPath": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\Shared\\Shared.csproj",
       "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-      "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\obj\\",
+      "outputPath": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\Shared\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -5793,6 +5793,20 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"

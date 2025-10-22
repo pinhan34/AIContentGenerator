@@ -7219,11 +7219,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj",
+      "projectUniqueName": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\ContentService\\ContentService.csproj",
       "projectName": "ContentService",
-      "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\ContentService.csproj",
+      "projectPath": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\ContentService\\ContentService.csproj",
       "packagesPath": "C:\\Users\\binoc\\.nuget\\packages\\",
-      "outputPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\ContentService\\obj\\",
+      "outputPath": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\ContentService\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\binoc\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -7240,8 +7240,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj": {
-              "projectPath": "D:\\ProjectsCursor\\AIContentGenerator_new\\src\\Shared\\Shared.csproj"
+            "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\Shared\\Shared.csproj": {
+              "projectPath": "D:\\ProjectsCursor\\AIContentGeneratorLast\\AIContentGenerator\\src\\Shared\\Shared.csproj"
             }
           }
         }
@@ -7322,6 +7322,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"

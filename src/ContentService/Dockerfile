@@ -21,7 +21,7 @@ COPY Shared/ Shared/
 # Remove development settings after copy
 RUN find . -name "appsettings.Development.json" -type f -delete
 
-#Build the project
+# Build the project
 WORKDIR "/src/ContentService"
 RUN dotnet publish "ContentService.csproj" -c Release -o /app/publish /p:UseAppHost=false
 
@@ -29,5 +29,5 @@ RUN dotnet publish "ContentService.csproj" -c Release -o /app/publish /p:UseAppH
 FROM base AS final
 WORKDIR /app
 COPY --from=build /app/publish .
-COPY ContentService/appsettings.json .
+COPY /src/ContentService/appsettings.json .  
 ENTRYPOINT ["dotnet", "ContentService.dll"]
